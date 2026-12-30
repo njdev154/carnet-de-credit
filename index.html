@@ -1,39 +1,53 @@
-<!doctype html><html lang="fr" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Carnet de crédit</title><meta name="claude:search" content="Carnet de dettes pour boutiquier : clients, achats à crédit, paiements, total à récupérer et rappel WhatsApp. Style cahier d’écolier.">
-<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<!doctype html><html lang="fr" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icone-180.png"><meta name="theme-color" content="#2b1e6b"><title>Carnet de crédit</title><meta name="claude:search" content="Carnet de dettes pour boutiquier : clients, achats à crédit, paiements, total à récupérer et rappel WhatsApp. Style cahier d’écolier.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--p:#fdfcf6;--e:#1b2a6b;--l:#cfe0f3;--m:#d9534f;--v:#1f7a4d;--c:#1d3b30}
-*{box-sizing:border-box;margin:0}html{background:var(--c)}
-body{font:400 16px/1.5 Karla,sans-serif;color:var(--e);background:var(--c);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
-.cahier{max-width:620px;margin:0 auto;min-height:100vh;background:var(--p) repeating-linear-gradient(transparent 0 31px,var(--l) 31px 32px);padding:0 16px 40px 46px;position:relative}
-.cahier:before{content:"";position:absolute;top:0;bottom:0;left:32px;border-left:2px solid var(--m)}
-h1,h2,.somme,.nom{font-family:Kalam,cursive}h1{font-size:2rem;padding-top:14px}h2{font-size:1.4rem;margin-top:18px}
-.total{margin:10px 0 18px;padding:14px 18px;background:var(--c);color:#fff;border-radius:6px 22px 6px 22px;transform:rotate(-1deg);box-shadow:0 8px 18px #0003}.total b{display:block;font:700 2.2rem Kalam,cursive}
-input,button,textarea{font:inherit;font-size:16px;color:inherit;min-height:46px}input,textarea{width:100%;background:#fff;border:0;border-bottom:2px solid var(--e);padding:8px 10px}
-button{border:2px solid var(--e);background:#fff;border-radius:30px;padding:6px 18px;font-weight:700;cursor:pointer;transition:transform .15s}button:active{transform:scale(.95)}.plein{background:var(--e);color:#fff}.vert{background:var(--v);border-color:var(--v);color:#fff}.rouge{background:var(--m);border-color:var(--m);color:#fff}
-form{display:grid;gap:10px;margin:8px 0}.rangee{display:flex;flex-wrap:wrap;gap:8px}.rangee>*{flex:1}
-ul{list-style:none;padding:0}li{animation:ecrit .35s ease-out both}@keyframes ecrit{from{opacity:0;transform:translateX(-18px)}}
-.client{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;border:0;border-radius:0;background:none;padding:8px 0;text-align:left;border-bottom:1px dashed var(--e)}.nom{font-size:1.25rem}.somme{font-size:1.2rem;white-space:nowrap;color:var(--m)}.solde .somme{color:var(--v);border:3px double var(--v);border-radius:6px;padding:0 8px;transform:rotate(-8deg)}
-.ligne{display:flex;justify-content:space-between;gap:8px;align-items:center;border-bottom:1px dashed var(--e);padding:6px 0}.ligne small{display:block}.ligne button{min-height:36px;padding:2px 12px}
-.msg{color:var(--m);font-weight:700}a.btn{display:block;text-align:center;text-decoration:none;background:var(--v);color:#fff;border-radius:30px;padding:11px;font-weight:700;margin-top:12px}
-details{margin-top:30px}summary{font-weight:700;cursor:pointer}[hidden]{display:none!important}
+:root{color-scheme:light;--f:#f4efe6;--e:#17132f;--i:#2b1e6b;--o:#ffb020;--m:#e0483e;--v:#12885a;--d:#6d6884}
+*{box-sizing:border-box;margin:0}body{font:400 16px/1.45 'DM Sans',sans-serif;background:var(--f);color:var(--e)}
+main{max-width:560px;margin:auto;padding:0 16px calc(110px + env(safe-area-inset-bottom))}
+h1,h2,.gros,.somme{font-family:'Bricolage Grotesque',sans-serif}h1{font-size:1.1rem}h2{font-size:1.25rem;margin:22px 0 8px}
+.haut{margin:0 -16px;padding:calc(18px + env(safe-area-inset-top)) 20px 54px;color:#fff;background:var(--i);border-radius:0 0 36px 36px;position:relative;overflow:hidden}
+.haut:before,.haut:after{content:"";position:absolute;border-radius:50%;background:var(--o);width:180px;height:180px;right:-60px;top:-60px;opacity:.9;animation:flotte 7s ease-in-out infinite alternate}.haut:after{width:110px;height:110px;right:70px;top:110px;background:#7c5cff;opacity:.45;animation-delay:-3s}@keyframes flotte{to{transform:translate(-22px,18px) scale(1.1)}}
+.haut>*{position:relative;z-index:1}.gros{display:block;font-size:2.7rem;font-weight:800;line-height:1.1;margin-top:14px}
+.jauge{height:10px;border-radius:9px;background:#ffffff30;margin:14px 0 6px;overflow:hidden}.jauge i{display:block;height:100%;width:0;background:var(--o);border-radius:9px;transition:width .9s cubic-bezier(.2,.8,.2,1)}
+input,button,textarea{font:inherit;font-size:16px;color:inherit;min-height:48px}input,textarea{width:100%;background:#fff;border:2px solid transparent;border-radius:16px;padding:10px 16px}input:focus{border-color:var(--i);outline:0}
+button{border:0;background:#fff;border-radius:30px;padding:8px 18px;font-weight:700;cursor:pointer;transition:transform .15s}button:active{transform:scale(.94)}:focus-visible{outline:3px solid var(--o)}.plein{background:var(--i);color:#fff}.vert{background:var(--v);color:#fff}.rouge{background:var(--m);color:#fff}
+#cherche{margin-top:-26px;position:relative;z-index:2;box-shadow:0 12px 28px #2b1e6b2b}
+.onglets{display:flex;gap:8px;margin:16px 0}.onglets [aria-pressed=true]{background:var(--e);color:#fff}
+ul{list-style:none;padding:0}li{animation:entre .45s cubic-bezier(.2,.8,.2,1) both}@keyframes entre{from{opacity:0;transform:translateY(16px)}}
+.client{display:flex;align-items:center;gap:12px;width:100%;border-radius:22px;padding:14px;margin-bottom:10px;text-align:left;box-shadow:0 4px 14px #17132f0f}
+.rond{flex:0 0 46px;height:46px;border-radius:16px;display:grid;place-items:center;font-weight:800;color:#fff}.qui{flex:1;min-width:0}.qui b{display:block}.qui small,.ligne small{color:var(--d);font-weight:400;display:block}
+.somme{font-weight:800;font-size:1.1rem;color:var(--m);white-space:nowrap}.solde .somme{color:var(--v);border:2px solid var(--v);border-radius:8px;padding:0 8px;animation:tampon .5s both}@keyframes tampon{from{transform:scale(2.4) rotate(-20deg);opacity:0}to{transform:rotate(-7deg)}}
+#vide{text-align:center;color:var(--d);padding:40px 20px}
+.fab{position:fixed;z-index:5;right:max(18px,calc(50% - 262px));bottom:calc(22px + env(safe-area-inset-bottom));background:var(--o);height:60px;padding:0 24px;box-shadow:0 12px 30px #ffb02070}
+dialog{border:0;margin:auto auto 0;width:100%;max-width:560px;border-radius:30px 30px 0 0;padding:24px 18px calc(24px + env(safe-area-inset-bottom));background:var(--f);color:var(--e)}dialog[open]{animation:monte .35s ease-out}@keyframes monte{from{transform:translateY(60%)}}dialog::backdrop{background:#17132f99}
+form{display:grid;gap:10px}.rangee{display:flex;flex-wrap:wrap;gap:8px}.rangee>*{flex:1}.vite button{padding:6px;min-height:40px}
+.ligne{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#fff;border-radius:18px;padding:10px 14px;margin-bottom:8px;border-left:6px solid var(--v)}.ligne.plus{border-color:var(--m)}.ligne button{background:var(--f);min-height:38px;font-size:.85rem}
+#fiche .haut{margin-inline:0}html,body{overflow-x:clip}
+.msg{color:var(--m);font-weight:700}a.btn{display:block;text-align:center;text-decoration:none;background:var(--v);color:#fff;border-radius:30px;padding:14px;font-weight:700;margin-top:12px}
+details{margin-top:30px;padding-bottom:40px}summary{font-weight:700;cursor:pointer}[hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style></head><body><main class="cahier">
-<h1>Carnet de crédit</h1>
-<section id="accueil">
-<div class="total">À récupérer<b id="total">0 FCFA</b><span id="nb"></span></div>
-<form id="ajout"><input id="nom" placeholder="Nom du client" aria-label="Nom du client" maxlength="40" required><div class="rangee"><input id="tel" type="tel" placeholder="Numéro (facultatif)" aria-label="Numéro"><button class="plein">Ouvrir un compte</button></div></form>
-<input id="cherche" type="search" placeholder="Chercher un nom" aria-label="Chercher un nom"><ul id="liste"></ul><p id="vide">Le cahier est vide. Écrivez votre premier client ci-dessus.</p>
+.jour{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.jour div{background:#fff;border-radius:18px;padding:12px 14px;color:var(--d);font-size:.85rem}.jour b{display:block;font-size:1.2rem;color:var(--m)}.jour div+div b{color:var(--v)}.plafond{display:block;margin:12px 0;font-weight:700;font-size:.85rem}.depasse{border:2px solid var(--m)}
+</style></head><body><main>
+<section id="accueil"><div class="haut"><h1>Carnet de crédit</h1><span class="gros" id="total">0 FCFA</span><span id="nb"></span><div class="jauge"><i id="jauge"></i></div><small id="recu"></small></div>
+<input id="cherche" type="search" placeholder="Chercher un client" aria-label="Chercher un client">
+<div class="jour"><div>Crédits du jour<b id="jc">0 FCFA</b></div><div>Payé aujourd’hui<b id="jp">0 FCFA</b></div></div>
+<div class="onglets"><button data-f="tous" aria-pressed="true">Tous</button><button data-f="doit" aria-pressed="false">Doivent</button><button data-f="solde" aria-pressed="false">Soldés</button></div>
+<ul id="liste"></ul><p id="vide">Votre carnet est vide.<br>Touchez « + Client » pour commencer.</p>
+<button class="fab" id="nouveau">+ Client</button>
+<dialog id="feuille"><form id="ajout"><h2>Nouveau client</h2><input id="nom" placeholder="Nom du client" aria-label="Nom" maxlength="40" required><input id="tel" type="tel" placeholder="Numéro WhatsApp (facultatif)" aria-label="Numéro"><button class="plein">Ouvrir son compte</button><button type="button" id="fermer">Annuler</button></form></dialog>
 <details><summary>Sauvegarder ou retrouver mon carnet</summary><p>Gardez ce texte en lieu sûr (par exemple envoyé à vous-même sur WhatsApp).</p><textarea id="sauve" rows="4" aria-label="Texte de sauvegarde"></textarea><div class="rangee"><button id="copier">Copier la sauvegarde</button><button id="rendre">Restaurer ce texte</button></div><p class="msg" id="info" role="status"></p></details>
 </section>
 <section id="fiche" hidden>
-<button id="retour">← Tous les clients</button><h2 id="qui"></h2><div class="total">Doit<b id="doit"></b></div>
-<form id="ecrire"><input id="montant" inputmode="numeric" placeholder="Montant en FCFA" aria-label="Montant" required><input id="motif" placeholder="Quoi ? (riz, savon…)" aria-label="Motif" maxlength="40"><div class="rangee"><button class="rouge" value="credit">Prend à crédit</button><button class="vert" value="paie">A payé</button></div><p class="msg" id="err" role="alert"></p></form>
+<button id="retour" style="margin-top:calc(14px + env(safe-area-inset-top))">← Tous les clients</button><h2 id="qui"></h2><div class="haut" style="margin-top:14px;border-radius:28px;padding:20px"><span>Reste à payer</span><span class="gros" id="doit"></span></div>
+<label class="plafond">Plafond de crédit (FCFA)<input id="plafond" inputmode="numeric" placeholder="Aucun"></label><p class="msg" id="haut-p" role="status"></p>
+<form id="ecrire"><input id="montant" inputmode="numeric" placeholder="Montant en FCFA" aria-label="Montant" required><div class="rangee vite"><button type="button" data-v="100">+100</button><button type="button" data-v="500">+500</button><button type="button" data-v="1000">+1 000</button><button type="button" data-v="5000">+5 000</button></div><input id="motif" placeholder="Quoi ? (riz, savon…)" aria-label="Motif" maxlength="40"><div class="rangee"><button class="rouge" value="credit">Prend à crédit</button><button class="vert" value="paie">A payé</button></div><p class="msg" id="err" role="alert"></p></form>
 <a class="btn" id="rappel" target="_blank" rel="noopener">Envoyer un rappel WhatsApp</a>
 <h2>Les écritures</h2><ul id="hist"></ul><p><button id="suppr">Supprimer ce client</button></p>
 </section></main>
 <script>
 const $=q=>document.querySelector(q),CLE="carnet-credit";
-let clients=[],ouvert=null,bloque=false;
+let clients=[],ouvert=null,bloque=false,filtre="tous";
+const couleurs=["#2b1e6b","#e0483e","#12885a","#c77700","#7c5cff","#0d7c8c"];
 const fcfa=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g," ")+" FCFA";
 const du=c=>c.l.reduce((s,x)=>s+x.m,0);
 const valide=d=>Array.isArray(d)&&d.every(c=>c&&typeof c.n==="string"&&typeof c.t==="string"&&Array.isArray(c.l)&&c.l.every(x=>Number.isFinite(x.m)&&typeof x.q==="string"&&typeof x.d==="string"));
@@ -47,27 +61,41 @@ function dessiner(){
   const tot=clients.reduce((s,x)=>s+Math.max(0,du(x)),0),n=clients.filter(x=>du(x)>0).length;
   $("#total").textContent=fcfa(tot);$("#nb").textContent=n?n+(n>1?" clients doivent":" client doit"):"Personne ne vous doit rien";
   $("#sauve").value=clients.length?JSON.stringify(clients):"";$("#vide").hidden=!!clients.length;
+  const ecrits=clients.flatMap(x=>x.l),pris=ecrits.reduce((s,x)=>s+Math.max(0,x.m),0),rendu=ecrits.reduce((s,x)=>s-Math.min(0,x.m),0),pc=pris?Math.min(100,Math.round(rendu/pris*100)):0;
+  const auj=new Date().toLocaleDateString("fr-FR"),du_jour=ecrits.filter(x=>x.d===auj);
+  $("#jc").textContent=fcfa(du_jour.reduce((s,x)=>s+Math.max(0,x.m),0));$("#jp").textContent=fcfa(du_jour.reduce((s,x)=>s-Math.min(0,x.m),0));
+  $("#jauge").style.width=pc+"%";$("#recu").textContent=pris?pc+" % déjà récupéré ("+fcfa(rendu)+")":"Les paiements reçus s’afficheront ici";
   const f=$("#cherche").value.toLowerCase(),L=$("#liste");L.textContent="";
-  clients.map((x,i)=>[x,i]).filter(([x])=>x.n.toLowerCase().includes(f)).sort((a,b)=>du(b[0])-du(a[0])).forEach(([x,i])=>{
-    const li=el("li"),b=el("button","client"+(du(x)<=0&&x.l.length?" solde":""));
-    b.append(el("span","nom",x.n),el("span","somme",du(x)<=0&&x.l.length?"SOLDÉ":fcfa(du(x))));b.onclick=()=>{ouvert=i;alerte("");dessiner();scrollTo(0,0)};li.append(b);L.append(li)});
+  clients.map((x,i)=>[x,i]).filter(([x])=>x.n.toLowerCase().includes(f)&&(filtre==="tous"||(filtre==="doit"?du(x)>0:du(x)<=0&&x.l.length>0))).sort((a,b)=>du(b[0])-du(a[0])).forEach(([x,i],k)=>{
+    const solde=du(x)<=0&&x.l.length,li=el("li"),b=el("button","client"+(solde?" solde":"")+(x.p&&du(x)>x.p?" depasse":"")),r=el("span","rond",x.n.slice(0,1).toUpperCase()),q=el("span","qui"),der=x.l[x.l.length-1];
+    li.style.animationDelay=Math.min(k,8)*50+"ms";r.style.background=couleurs[(x.n.charCodeAt(0)+x.n.length)%couleurs.length];
+    q.append(el("b","",x.n),el("small","",der?"Dernière écriture le "+der.d:"Nouveau compte"));
+    b.append(r,q,el("span","somme",solde?"SOLDÉ":fcfa(du(x))));b.onclick=()=>{ouvert=i;alerte("");dessiner();scrollTo(0,0)};li.append(b);L.append(li)});
   if(!c)return;
   $("#qui").textContent=c.n+(c.t?" · "+c.t:"");$("#doit").textContent=fcfa(du(c));
+  $("#plafond").value=c.p||"";$("#haut-p").textContent=c.p&&du(c)>c.p?"Plafond dépassé de "+fcfa(du(c)-c.p)+".":"";
   const num=c.t.replace(/\D/g,""),r=$("#rappel");r.hidden=!(du(c)>0&&num.length>=10);
   r.href="https://wa.me/"+(num.length===10?"225"+num:num)+"?text="+encodeURIComponent(`Bonjour ${c.n}, petit rappel : il reste ${fcfa(du(c))} sur votre compte à la boutique. Merci !`);
   const H=$("#hist");H.textContent="";
-  c.l.map((x,i)=>[x,i]).reverse().forEach(([x,i])=>{const li=el("li","ligne"),t=el("div"),b=el("button","","Effacer");
+  c.l.map((x,i)=>[x,i]).reverse().forEach(([x,i])=>{const li=el("li","ligne"+(x.m>0?" plus":"")),t=el("div"),b=el("button","","Effacer");
     t.append(el("b","",(x.m>0?"+ ":"− ")+fcfa(Math.abs(x.m))),el("small","",x.d+" · "+(x.q||(x.m>0?"Crédit":"Paiement"))));
     b.onclick=()=>confirmer(b,()=>{c.l.splice(i,1);garder();dessiner()});li.append(t,b);H.append(li)});
 }
-$("#ajout").onsubmit=e=>{e.preventDefault();const n=$("#nom").value.trim();if(!n)return;clients.push({n,t:$("#tel").value.trim(),l:[]});ouvert=clients.length-1;e.target.reset();garder();alerte("");dessiner()};
+$("#ajout").onsubmit=e=>{e.preventDefault();const n=$("#nom").value.trim();if(!n)return;clients.push({n,t:$("#tel").value.trim(),l:[]});ouvert=clients.length-1;e.target.reset();garder();alerte("");$("#feuille").close();dessiner()};
+$("#nouveau").onclick=()=>$("#feuille").showModal();$("#fermer").onclick=()=>$("#feuille").close();
+document.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>{filtre=b.dataset.f;document.querySelectorAll("[data-f]").forEach(x=>x.setAttribute("aria-pressed",x===b));dessiner()});
+document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{$("#montant").value=(Number($("#montant").value.replace(/\s/g,""))||0)+Number(b.dataset.v)});
 $("#ecrire").onsubmit=e=>{e.preventDefault();const m=Number($("#montant").value.replace(/\s/g,"")),c=clients[ouvert],paie=e.submitter&&e.submitter.value==="paie";
   if(!Number.isInteger(m)||m<=0){$("#err").textContent="Écrivez un montant en chiffres.";return}
   if(paie&&m>du(c)){$("#err").textContent="Le paiement dépasse ce que le client doit.";return}
+  if(!paie&&c.p&&du(c)+m>c.p&&$("#ecrire").dataset.force!==String(m)){$("#ecrire").dataset.force=String(m);$("#err").textContent="Dépasse le plafond de "+fcfa(c.p)+". Touchez encore « Prend à crédit » pour accepter.";return}
+  delete $("#ecrire").dataset.force;
   c.l.push({m:paie?-m:m,q:$("#motif").value.trim(),d:new Date().toLocaleDateString("fr-FR")});e.target.reset();$("#err").textContent="";garder();dessiner()};
-$("#retour").onclick=()=>{ouvert=null;dessiner()};
+$("#retour").onclick=()=>{ouvert=null;delete $("#ecrire").dataset.force;dessiner()};
 $("#suppr").onclick=e=>confirmer(e.target,()=>{clients.splice(ouvert,1);ouvert=null;garder();dessiner()});
 $("#cherche").oninput=dessiner;
+$("#plafond").onchange=e=>{const v=Number(e.target.value.replace(/\s/g,""));clients[ouvert].p=Number.isInteger(v)&&v>0?v:0;garder();dessiner()};
+if("serviceWorker"in navigator&&/github\.io$|^127\.|^localhost$/.test(location.hostname))navigator.serviceWorker.register("sw.js").catch(()=>{});
 $("#copier").onclick=async()=>{try{await navigator.clipboard.writeText($("#sauve").value);$("#info").textContent="Sauvegarde copiée."}catch(e){$("#sauve").select();$("#info").textContent="Texte sélectionné : copiez-le."}};
 $("#rendre").onclick=e=>confirmer(e.target,()=>{try{const d=JSON.parse($("#sauve").value);if(!valide(d))throw 0;clients=d;bloque=false;garder();dessiner();$("#info").textContent="Carnet restauré."}catch(x){$("#info").textContent="Ce texte n’est pas une sauvegarde valide."}});
 dessiner();
